@@ -121,6 +121,53 @@ aside button:focus-visible,aside summary:focus-visible{outline:2px solid white;o
 @media(max-width:1000px){#sheet .compareWrap,#sheet .priceWrap{grid-template-columns:1fr 1.28fr;gap:18px}#sheet #partsList{grid-template-columns:repeat(2,1fr)}#sheet .cols{gap:10px}.itemName{font-size:14px}}
 @media(max-width:850px){#tabs button{padding:10px 9px}#sheet .compareWrap,#sheet .priceWrap{display:flex;flex-direction:column;align-items:stretch}.dataPane{order:-1}.blueprint{min-height:0;padding:14px}.round{max-width:200px}.chart{padding:0 12px 14px}.round strong{font-size:22px}#sheet .cols>div{margin-bottom:14px}#sheet .cols{display:block}#sheet #partsList{gap:9px}.mini small{left:8px;top:6px}.itemName{padding:8px;font-size:13px}.itemName span{min-width:22px;height:22px}.mini img{height:105px}.price label{font-size:14px}#sheet .price{gap:6px;font-size:13px}#sheet .choices button{font-size:12px;min-width:112px}#sheet .fields label{font-size:11px}#sheet{padding:15px;font-size:14px}#strip{gap:8px}.illustration{padding:16px 16px 10px}}
 @media(prefers-reduced-motion:reduce){.mini img{transition:none}}
+#sheet #entry0 .compareWrap{grid-template-columns:1.04fr 1fr;gap:clamp(26px,3.4vw,62px)}
+#entry0 .blueprint{background-color:#15201c;background-image:radial-gradient(ellipse at 35% 42%,#39554a66,transparent 64%),radial-gradient(#ffffff1c .8px,transparent .9px);background-size:auto,15px 15px;padding:24px 28px;gap:14px;align-self:stretch}
+#entry0 .blueprint svg{max-height:342px;overflow:visible}
+#sheet #entry0 text{font-family:Arial,sans-serif;font-weight:600;font-size:14px}
+.wheelKey,.readings{display:flex;align-items:center;justify-content:space-between}
+.wheelKey{justify-content:center;gap:24px;font-size:14px;font-weight:bold}
+.wheelKey span{display:flex;align-items:center;gap:8px}
+.wheelKey span:before{content:'';width:16px;border-top:2px dashed #c6d6cf}
+.wheelKey span+span{color:#d4f734}.wheelKey span+span:before{border-top:2px solid}
+.readings{border-top:1px solid #ffffff29;padding-top:18px;font-size:13px;color:#c4cec9}
+.readings div{flex:1;text-align:center}.readings div+div{border-left:1px solid #ffffff26}
+.readings b{display:block;color:white;font-size:clamp(19px,1.85vw,32px);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.readings i{display:inline;background:none;color:inherit;padding:0;margin:0;font:500 13px Arial}
+.readings div:first-child b{color:var(--lime)}
+#entry0 .sectionTitle{margin:5px 0 9px}
+#entry0 .dataPane{color:#435049;font-size:15px}
+#entry0 .dataPane h3{color:#19211c}
+#entry0 .choices{margin:20px 0 16px;gap:8px}
+#entry0 .choices button{display:flex;align-items:center;justify-content:center;gap:10px;border-radius:10px;font-size:16px;padding:12px 6px}
+#entry0 .choices span{background:#ecf0eb;color:#334438;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;font:700 12px Arial}
+#entry0 .choices [aria-pressed=true] span{background:#d4f734;color:#19211c}
+.codeLine{display:grid;grid-template-columns:1.25fr 1fr 1fr;border-radius:12px;background:white;border:1px solid #cdd4cb;padding:13px 0}
+.codeLine label,.gapLine label{display:block;position:relative;letter-spacing:0;text-transform:none;font:500 13px Arial;color:#505d55;min-width:0;padding:0 16px}
+.codeLine label+label{border-left:1px solid #dbe0d8}
+#entry0 input{background:transparent;border:none;color:#17211b;padding:5px 28px 0 0;font:bold 24px Arial;letter-spacing:-.03em;display:block;width:100%;appearance:textfield}
+#entry0 input::-webkit-inner-spin-button{appearance:none}
+#entry0 input:focus-visible{outline:2px solid #507135;outline-offset:2px}
+.suffix{position:absolute;right:16px;bottom:4px;color:#627167}
+.gapLine{display:grid;grid-template-columns:40% 1fr;align-items:center;gap:14px;margin-top:12px;border-radius:12px;background:#edf1e9;padding:14px 12px 14px 0}
+#entry0 #measure{padding:0;background:none;color:#3e5144;line-height:1.4}
+#entry0 .blocked{background:#ffead6}#entry0 .blocked #measure{color:#8a3100}
+.gapLine label{border-right:1px solid #ccd8cb}
+#entry0 input::placeholder{color:#64726b;font:500 16px Arial;letter-spacing:0}
+.sourceHint{font-size:13px;margin-top:12px;color:#59685d}
+#sheet #entry0 .cols{margin:24px 0 0;gap:12px}
+#sheet #entry0 .cols>div{padding:0;border:none}
+#entry0 .fold{margin:0;background:white;border:1px solid #dce1da;border-radius:12px;padding:16px}
+#entry0 .fold summary{gap:14px;align-items:center}
+#entry0 .fold summary svg{width:32px;height:32px;flex:none;stroke:#48624b}
+#entry0 .fold summary span{flex:1}
+#entry0 .fold summary b{display:block;font-size:16px;letter-spacing:-.02em}
+#entry0 .fold summary small{display:block;font:400 13px Arial;text-transform:none;color:#57665e;letter-spacing:0;margin-top:4px}
+#entry0 .references{background:none;padding:0;color:#48564e;font-size:13px}
+#entry0 .references summary{justify-content:start;min-height:32px}
+@media(max-width:1050px){#entry0 .blueprint{padding:20px 14px}.codeLine label,.gapLine label{padding:0 10px}.suffix{right:9px}#entry0 .choices button{font-size:14px;gap:5px}#entry0 .fold{padding:12px}}
+@media(max-width:850px){#sheet #entry0 .compareWrap{gap:18px}#entry0 .dataPane{font-size:14px}#entry0 .blueprint{gap:10px}#entry0 .blueprint svg{max-height:280px}#entry0 .choices{margin:12px 0}#entry0 .choices button{padding:9px 3px}#entry0 input{font-size:20px;padding-right:20px}.readings{font-size:12px;padding-top:13px}.readings b{font-size:18px}.readings i{font-size:10px}#entry0 .blueprint{min-height:0}#entry0 .cols>div{margin-bottom:8px}.suffix{font-size:11px}.codeLine label,.gapLine label{font-size:12px}.gapLine{gap:10px}#entry0 #measure{font-size:13px}.sourceHint{font-size:12px}#sheet #entry0 text{font-size:17px}}
+@media(max-width:370px){#entry0 .choices button{font-size:12px}.codeLine label{padding-inline:6px}.suffix{right:5px}#entry0 .blueprint{padding:14px 8px}.readings b{font-size:16px}.readings i{display:block}.wheelKey{font-size:12px}#sheet #entry0 text{font-size:16px}}
 </style>
 <header><div><i>///</i> OFICINA 3D</div><small>Estudo 01 &nbsp; / &nbsp; Montagem</small></header>
 <main><div class=row><h1>Caloi 29 <span>×</span> Polo Track</h1><button id=status>Uso não validado ↗</button></div>
@@ -591,27 +638,12 @@ const select=$('choose')
 inventory.forEach(([name],i)=>select.add(new Option(name,i)))
 let yaw,pitch,zoom,focus,fy,step=0,mode='stage',progress=1,playing=false,frame=0,see=false,zfocus=0
 const reduce=matchMedia('(prefers-reduced-motion: reduce)'),names=['stock','car','rear','explode']
-let lastPaint=0,slowCount=0,backToFull=0,fastRatio=1.25
-function nativeRatio(){return Math.min(devicePixelRatio,c.clientWidth<650?1.55:1.85)}
-function adaptivePaint(){
- const now=performance.now(),dt=now-lastPaint
- const active=playing||flight||drag
- if(active&&dt>45&&dt<1000)slowCount++
- if(active&&slowCount>=3){fastRatio=Math.max(.72,fastRatio-.2);slowCount=0}
- const quality=active?Math.min(fastRatio,nativeRatio()):nativeRatio()
- if(Math.abs(r.getPixelRatio()-quality)>.01)r.setPixelRatio(quality)
- lastPaint=now
- clearTimeout(backToFull)
- if(quality<nativeRatio())backToFull=setTimeout(()=>{
-   if(!playing&&!flight&&!drag){r.setPixelRatio(nativeRatio());r.render(s,cam)}
- },220)
- r.render(s,cam)
-}
+function nativeRatio(){return Math.min(devicePixelRatio,2)}
 
 function draw(){
  let w=c.clientWidth,h=c.clientHeight,half=Math.max(.8,1.18*h/w)/zoom
  Object.assign(cam,{left:-half*w/h,right:half*w/h,top:half,bottom:-half});cam.updateProjectionMatrix();ground.visible=front.visible&&(orig.visible||pedals.visible)&&pitch>.005
- cam.position.set(focus+5*Math.sin(yaw)*Math.cos(pitch),fy+5*Math.sin(pitch),zfocus+5*Math.cos(yaw)*Math.cos(pitch));cam.lookAt(focus,fy,zfocus);adaptivePaint()
+ cam.position.set(focus+5*Math.sin(yaw)*Math.cos(pitch),fy+5*Math.sin(pitch),zfocus+5*Math.cos(yaw)*Math.cos(pitch));cam.lookAt(focus,fy,zfocus);r.render(s,cam)
 }
 function resize(){r.setPixelRatio(nativeRatio());r.setSize(c.clientWidth,c.clientHeight,false);draw()}
 function destination(){
@@ -855,15 +887,86 @@ const split=drawTag('div','compareWrap')
 const colsM=measures.querySelector('.cols')
 while(measures.firstChild!==colsM)dataPane.append(measures.firstChild)
 split.append(diag,dataPane);measures.prepend(split)
+const mm=(x,signed=false)=>x.toLocaleString('pt-BR',{maximumFractionDigits:2,signDisplay:signed?'exceptZero':'auto'})
+const intro=dataPane.querySelector('.sectionTitle')
+intro.textContent='Compare o seu estepe'
+intro.nextSibling.textContent='As fichas do Polo Track 2026 divergem. Confira o código na lateral do pneu ou informe a medida abaixo.'
+dataPane.querySelector('.kicker').textContent='Velox 29   /   Polo Track'
+const choices=dataPane.querySelector('.choices')
+for(let [i,b] of [...choices.children].entries()){
+ b.innerHTML='<span>'+(i?'B':'A')+'</span>'+ (i?'125/70 R18':'175/70 R14')
+}
+let codes=drawTag('div','codeLine')
+let measureLabels=[...dataPane.querySelectorAll('.fields label')]
+const gapLine=drawTag('div','gapLine')
+measureLabels.forEach((l,i)=>{
+ const inp=l.querySelector('input')
+ l.firstChild.textContent=['Largura','Perfil','Aro','Vão entre tubos'][i]
+ inp.inputMode='numeric'
+ l.append(drawTag('span','suffix',['mm','%','pol.','mm'][i]))
+ if(i<3)codes.append(l);else gapLine.append(l)
+})
+const hint=drawTag('div','sourceHint','A simulação 3D usa A. O desenho e o avanço por pedalada acompanham os valores acima.')
+dataPane.querySelector('.fields').replaceWith(codes,gapLine)
+gapLine.append($('measure'))
+dataPane.append(hint)
+const sources=measures.querySelector(':scope > p')
+const refList=drawTag('details','references','<summary>Fontes e referências</summary>')
+sources.before(refList);refList.append(sources)
+const icons=['<circle cx="6" cy="16" r="4"/><circle cx="20" cy="16" r="4"/><path d="m6 16 5-8 3 8H6m8 0 3-8h-6m9 8-4-12h3M8 6h4"/>','<circle cx="13" cy="12" r="10"/><circle cx="13" cy="12" r="7"/><circle cx="13" cy="12" r="2"/><path d="M13 5v5m0 4v5M6 12h5m4 0h5"/>','<path d="M3 5v15M23 5v15M3 12h20M7 8l-4 4 4 4m12-8 4 4-4 4"/>']
+;[...colsM.children].forEach((item,i)=>{
+ let fold=item.querySelector('details'),summary=fold.querySelector('summary')
+ let h=item.querySelector('h3'),sub=item.querySelector('strong')
+ summary.innerHTML=svgLine(icons[i],'0 0 26 24')+'<span><b>'+h.textContent+'</b><small>'+sub.textContent+'</small></span>'
+ h.remove();sub.remove()
+})
 function diagram(){
- let width=+$('widthP').value,rad=diam/736*99
- if(!diam){diag.textContent='Aguardando medidas válidas';return}
- const diff=(diam-736)/2;const sc=99/Math.max(736,diam);rad=sc*diam
- diag.innerHTML='<div class=keys><span>Velox</span><span>Polo</span></div>'+svgLine('<g transform="translate(0 0)"><path class="hair" d="M10 147H394M149 19V276"/><circle cx="149" cy="147" r="'+(736*sc)+'" stroke-width="2"/><circle cx="149" cy="147" r="'+(622*sc)+'" stroke-dasharray="2 4"/><circle cx="149" cy="147" r="'+rad+'" class="acid" stroke-width="3"/><circle cx="149" cy="147" r="'+(+$('rim').value*25.4*sc)+'" class="acid"/><circle cx="149" cy="147" r="10"/><path d="M45 '+(147-736*sc)+'H19m26 '+1472*sc+'H19M27 '+(147-736*sc)+'v'+1472*sc+'"/><text x="17" y="147" transform="rotate(-90 17 147)">736 mm</text><path class="acid" d="M149 147L220 33H320"/><text class="greenText" x="266" y="25">Ø '+diam.toLocaleString('pt-BR')+' mm</text><rect x="'+(334-width*sc)+'" y="'+(147-rad)+'" width="'+width*sc*2+'" height="'+rad*2+'" rx="14" class="acid"/><rect x="'+(334-57*sc)+'" y="'+(147-736*sc)+'" width="'+(114*sc)+'" height="'+(1472*sc)+'" rx="10" stroke-dasharray="3 4"/><path d="M'+(334-width*sc)+' 255v10m0 -5h'+width*sc*2+'v-5m0 0v10"/><text x="334" y="283">'+width+' mm</text></g>','0 0 420 300')+'<div class=results><div>Raio<strong>'+diff.toLocaleString('pt-BR',{signDisplay:'exceptZero'})+' mm</strong></div><div>Por lado<strong>'+((width-57)/2).toLocaleString('pt-BR',{signDisplay:'exceptZero'})+' mm</strong></div></div>'
+ const w=+$('widthP').value,rim=+$('rim').value,g=+$('gap').value
+ const code=$('optA').ariaPressed==='true'?'A':$('optB').ariaPressed==='true'?'B':'Manual'
+ if(!diam){diag.innerHTML='<div class="emptySketch">Complete as medidas para comparar as rodas.</div>';return}
+ const sc=112/Math.max(736,diam),bikeR=736*sc,carR=diam*sc,inner=rim*25.4*sc,half=w*sc
+ const x=161,y=146,z=393
+ const strokes=(n,fn)=>Array.from({length:n},(_,k)=>fn(k*360/n)).join('')
+ const top=y-bikeR,bot=y+bikeR,left=z-half,right=z+half
+ const graphic=`
+ <defs>
+ <pattern id="tyremark" width="8" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path d="M0 0h8" stroke="#d8fa51" stroke-opacity=".24" stroke-width="3"/></pattern>
+ <linearGradient id="faceTint" x2=".85" y2="1"><stop stop-color="#dbfb57" stop-opacity=".15"/><stop offset="1" stop-color="#dbfb57" stop-opacity=".015"/></linearGradient>
+ </defs>
+ <path d="M39 146H456 M161 22V270 M393 18V271" class="hair"/>
+ <g transform="translate(${x} ${y})">
+ ${strokes(32,a=>`<path transform="rotate(${a})" d="M-4 -8L2 -${622*sc}" stroke="#9daea7" opacity=".32" stroke-width=".85"/>`)}
+ <g stroke="#b7ccc2"><circle r="${bikeR}" stroke-width="1.8"/><circle r="${bikeR-4}" stroke-dasharray="1 5" stroke-width="4" opacity=".55"/><circle r="${622*sc}" opacity=".7"/></g>
+ <g stroke="#d4f734">
+ <circle r="${carR}" fill="url(#faceTint)" stroke-width="2.3"/>
+ <circle r="${carR-4}" stroke-dasharray="2 4" stroke-width="3" opacity=".45"/>
+ <circle r="${inner}" fill="#1c2924"/>
+ <circle r="${inner*.91}" opacity=".5"/>
+ ${strokes(14,a=>`<circle transform="rotate(${a})" cy="-${inner*.725}" r="${inner*.11}" fill="#111a17" opacity=".65"/>`)}
+ <circle r="${inner*.43}" opacity=".65"/>
+ ${strokes(4,a=>`<circle transform="rotate(${a+45})" cy="-${inner*.3}" r="${inner*.049}"/>`)}
+ <circle r="${inner*.15}"/>
+ </g></g>
+ <path d="M34 ${top}H19m7 0V${bot}m-7 0H34"/>
+ <text transform="translate(15 146) rotate(-90)">736 mm</text>
+ <path class="acid" d="M${x+carR*.707} ${y-carR*.707}L275 27H341"/>
+ <circle cx="${x+carR*.707}" cy="${y-carR*.707}" r="3" fill="#d4f734" stroke="none"/>
+ <text class="greenText" x="306" y="19">Ø ${mm(diam)} mm</text>
+ <rect x="${left}" y="${y-carR}" width="${half*2}" height="${carR*2}" rx="${half*.45}" stroke="#d4f734" stroke-width="2" fill="url(#tyremark)"/>
+ <rect x="${z-57*sc}" y="${top}" width="${114*sc}" height="${2*bikeR}" rx="${45*sc}" stroke="#eee" stroke-dasharray="4 4" fill="#15241d" fill-opacity=".75"/>
+ <path class="acid" d="M${left} 266v10m0 -5H${right}m0 -5v10"/>
+ <text x="${z}" y="293" class="greenText">${mm(w)} mm</text>
+ `
+ diag.innerHTML='<div class="wheelKey"><span>Velox 29</span><span>Estepe '+code+'</span></div>'+svgLine(graphic,'0 0 470 302')+'<div class="readings"><div>Diâmetro<b>'+mm(diam)+' <i>mm</i></b></div><div>Δ Raio<b>'+mm((diam-736)/2,true)+' <i>mm</i></b></div><div>Δ Por lado<b>'+mm((w-57)/2,true)+' <i>mm</i></b></div></div>'
+ const msg=$('measure')
+ gapLine.classList.toggle('blocked',g>0&&g<=w)
+ msg.textContent=!g||!$('gap').checkValidity()?'Meça o ponto mais estreito por onde o pneu passa.':g<=w?'Sem folga nominal. Interrompa a adaptação.':mm((g-w)/2)+' mm por lado, em teoria. Não valida o encaixe.'
 }
 diagram()
-$('sheet').addEventListener('input',diagram)
+$('sheet').addEventListener('input',e=>{if(measures.contains(e.target))diagram()})
 for(let id of ['optA','optB'])$(id).addEventListener('click',diagram)
+
+
 ;[...$('partsList').children].forEach((btn,i)=>{
  btn.innerHTML='<div class=mini><small>0'+(i+1)+'</small><img alt="" src="'+thumbs[i]+'"></div><div class=itemName>'+inventory[i+1][0]+'<span>↗</span></div>'
  btn.title='Isolar no modelo 3D'
