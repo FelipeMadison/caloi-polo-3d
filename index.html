@@ -9,6 +9,48 @@
 @media(max-width:1150px){nav button span{display:none}nav button[aria-pressed=true] span{display:block}aside{padding:18px}}
 @media(max-width:850px){main>.row{flex-direction:row;align-items:center;flex-wrap:wrap}#status{font-size:11px;padding:7px}main{padding-top:15px}h1{font-size:clamp(22px,5.6vw,32px)}section{margin:12px 0}nav{right:auto}nav button{min-width:42px;justify-content:center}article{min-height:clamp(320px,84vw,470px)}#legend{top:60px;bottom:auto;left:10px;right:auto;font-size:9px}aside{gap:8px;padding:14px 17px}#strip{flex-wrap:wrap}#strip b{font-size:14px}#tabs{gap:1px;width:100%;justify-content:space-between}#tabs button{font-size:13px;padding:11px 8px}#sheet{padding:8px 12px}#gearbox{padding:8px 0}.player{padding-top:4px}#choose{bottom:59px;right:10px}#steps button{height:28px;min-height:28px}.player button{font-size:12px;padding:11px 6px}#play{min-width:78px}}
 @media(max-width:360px){.player .row{gap:0}#back,#again{width:30px;min-width:30px}#tabs button{padding-inline:6px}}
+aside{--lime:#d4f734;background:#191f1c;gap:16px;padding:22px 26px;min-width:0}
+.rail,.rail button,.transport,.advance,#drive,#next{display:flex;align-items:center}
+.rail{gap:14px}#chapters{width:auto;height:40px;gap:8px;padding:0;color:#eef1ed;border-radius:4px}
+#chapters svg{width:20px;color:#bac3bd}#num{font:600 13px Arial;letter-spacing:.04em;color:#e0e5df;white-space:nowrap}
+#steps{flex:1;gap:0}#steps button,#steps button.done,#steps button[aria-pressed=true]{height:38px;border-radius:3px;min-width:0;min-height:0;background:none;padding:0;box-shadow:none}
+#steps button:before,#steps button.done:before,#steps button[aria-pressed=true]:before{background:#59645d;border-radius:6px;box-shadow:none;height:3px;width:calc(100% - 4px);transition:height .25s,background .25s}
+#steps button.done:before{background:#aabe53}#steps button[aria-pressed=true]:before,#steps button:hover:before{height:9px;background:var(--lime)}
+#story{display:flex;flex-direction:column;gap:10px;flex:1;justify-content:center}
+#title{font-size:clamp(25px,2.03vw,33px);line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
+#brief{color:#bec8c0;font-size:15px;line-height:1.4;text-wrap:pretty}
+#gearbox{padding:10px 0 0;border:0}#drive{justify-content:center;gap:0;position:relative}
+#drive label{position:relative;display:grid;justify-items:center;gap:5px;font:500 13px Arial;text-transform:none;letter-spacing:0;color:#cbd4cd;flex:0 0 104px}
+.dial{position:relative;display:grid;place-items:center;width:100px;height:100px;isolation:isolate}
+.dial svg{position:absolute;inset:0;width:100%;height:100%;stroke:none;fill:#444e47;z-index:-1}
+#smallRing{transform:scale(.83)}.dial circle{fill:#212923;stroke:#617064;stroke-width:1}
+#drive select{width:100%;height:100%;position:absolute;inset:0;opacity:0;cursor:pointer;padding:0;margin:0}
+.dial:focus-within{outline:2px solid white;border-radius:100%}
+.dial:after{content:attr(data-value);font:600 24px Arial;color:var(--lime);font-variant-numeric:tabular-nums;letter-spacing:-1px;pointer-events:none}
+.dial:before{content:'';position:absolute;top:66%;width:6px;height:6px;transform:rotate(45deg);border:solid #e5ebdf;border-width:0 1.5px 1.5px}
+#connect{width:42px;height:80px;margin:20px -10px 0;color:#727f74;stroke-dasharray:3 4;stroke-width:2}
+#drive label:hover .dial svg{fill:#748364}#meters{display:block;color:#dce3dc;text-align:center;font-size:14px;line-height:1.45;font-variant-numeric:tabular-nums}
+#meters b{color:var(--lime);font-size:17px}#meters span{display:block;color:#ffd598;font-size:13px}
+#context summary{display:flex;align-items:center;gap:6px;list-style:none;width:fit-content;min-height:34px;color:#c5cec7;font-weight:500;font-size:14px}#context summary:before{content:'+';font-size:19px;line-height:1}#context[open] summary:before{content:'−'}#context p{margin:6px 0}
+.player{border:0;padding:0;display:grid;gap:12px}.transport{gap:10px}.advance{gap:10px}
+.player #again,.player #play,.player #back{height:42px;min-width:42px;width:42px;border-radius:50%;display:grid;place-items:center;background:#313b34;padding:0;color:#fff}
+.player #again{background:none;color:#c8d2ca;min-width:34px;width:34px}
+.player svg{width:21px;height:21px}#play svg{fill:currentColor;stroke:none}#scrub{flex:1;min-width:0;appearance:none;background:transparent;height:36px}
+#scrub::-webkit-slider-runnable-track{height:3px;background:linear-gradient(to right,var(--lime) var(--fill,100%),#515d54 0);border-radius:4px}
+#scrub::-webkit-slider-thumb{appearance:none;background:var(--lime);border-radius:50%;width:11px;height:11px;margin-top:-4px}
+#pct{display:block;letter-spacing:0;color:#bac4bc;font:12px Arial;width:32px;text-align:right}
+.player #next{height:44px;background:var(--lime);color:#161b18;justify-content:space-between;border-radius:24px;flex:1;padding:0 16px;font-size:14px;gap:8px}
+.player #next span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#next svg{flex:none;transition:transform .22s}#next:hover svg{transform:translateX(3px)}
+#play.free{width:auto;border-radius:24px;padding-inline:18px}.transport:has(.free){justify-content:space-between}
+aside button:focus-visible,aside summary:focus-visible{outline:2px solid white;outline-offset:2px}
+@media(max-width:1150px){aside{padding:18px}}
+@media(max-width:850px){aside{gap:9px;padding:12px 18px 17px}#story{gap:5px}#gearbox{display:flex;align-items:center;gap:10px;padding-top:4px}#drive label{flex-basis:78px;gap:1px;font-size:12px}.dial{width:78px;height:78px}.dial:after{font-size:19px}#connect{margin:16px -7px 0;width:31px;height:60px}#meters{font-size:12px;flex:1;margin:0}#meters b{display:block;font-size:18px}.player{gap:6px}#brief{font-size:14px}#title{font-size:24px}}
+@media(prefers-reduced-motion:reduce){aside *,.rail *:before{transition:none!important}}
+#connect{overflow:visible;pointer-events:none;position:relative;z-index:1}
+.dial:before{border-width:0 1.5px 1.5px 0}
+.dial svg g{transform-box:fill-box;transform-origin:center}
+@media(max-width:350px){#drive label{flex-basis:68px}.dial{width:68px;height:68px}#meters b{font-size:16px}}
+@media(max-width:850px){#connect{margin-top:16px}}
 </style>
 <header><div><i>///</i> OFICINA 3D</div><small>Estudo 01 &nbsp; / &nbsp; Montagem</small></header>
 <main><div class=row><h1>Caloi 29 <span>×</span> Polo Track</h1><button id=status>Uso não validado ↗</button></div>
@@ -20,12 +62,24 @@
 <button id=explode aria-label="Explodida" title="Explodida"><svg viewBox="0 0 32 24"><ellipse cx="16" cy="12" rx="4" ry="10"/><ellipse cx="7" cy="12" rx="2" ry="6"/><ellipse cx="25" cy="12" rx="2" ry="6"/><path d="M1 12h30" stroke-dasharray="2 3"/></svg><span>Explodida</span></button></nav>
 <select id=choose hidden aria-label="Examinar componente da vista explodida"></select><small class=legend id=legend></small>
 <div class=tools><button id=minus aria-label="Afastar">−</button><button id=plus aria-label="Aproximar">+</button><button id=reset aria-label="Restaurar câmera">↺</button><button id=cut aria-pressed=false>Raio X</button></div><small class=tip>Arraste para girar · Role para ampliar</small></article>
-<aside><div class=row><small class=tag id=num></small><button id=chapters aria-label="Índice de etapas" title="Índice de etapas">☰</button></div>
-<div id=steps></div><h2 aria-live=polite id=title></h2><p id=brief></p>
-<div id=gearbox><div class=row><label>Coroa<select id=teeth aria-label="Coroa"></select></label><em>×</em><label>Pinhão<select id=pin aria-label="Pinhão"></select></label></div><output id=meters></output></div>
-<details id=context><summary>Entenda o encaixe</summary><p id=desc></p><p id=note></p></details>
-<div class=player><input type=range id=scrub min=0 max=100 step=1 value=100 aria-label="Progresso da animação">
-<div class=row><button id=back aria-label="Etapa anterior">←</button><button id=play>Reproduzir</button><button id=again aria-label="Repetir" title="Repetir">↻</button><small id=pct></small><button id=next class=go>Próxima →</button></div></div></aside></section>
+<aside>
+<div class="rail"><button id=chapters title="Todas as etapas" aria-label="Índice de etapas"><svg viewBox="0 0 24 24"><path d="M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11"/></svg><small id=num></small></button><div id=steps></div></div>
+<div id=story>
+<h2 aria-live=polite id=title></h2><p id=brief></p>
+<div id=gearbox>
+<div id=drive>
+<label for=teeth>Coroa<span class=dial><svg id=bigRing viewBox="-54 -54 108 108" aria-hidden=true></svg><select id=teeth aria-label="Coroa em dentes"></select></span></label>
+<svg id=connect viewBox="0 0 42 80" aria-hidden=true><path d="M-38 -6L87 2M-38 86L87 78"/></svg>
+<label for=pin>Pinhão<span class=dial><svg id=smallRing viewBox="-54 -54 108 108" aria-hidden=true></svg><select id=pin aria-label="Pinhão em dentes"></select></span></label>
+</div>
+<output id=meters aria-live=polite></output></div>
+<details id=context><summary>Detalhes</summary><p id=desc></p><p id=note></p></details>
+</div>
+<div class=player>
+<div class=transport><button id=play>Reproduzir</button><input type=range id=scrub min=0 max=100 step=1 value=100 aria-label="Progresso da animação"><small id=pct></small><button id=again aria-label="Repetir" title="Repetir"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button></div>
+<div class=advance><button id=back aria-label="Etapa anterior"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button id=next></button></div>
+</div></aside></section>
+
 <dialog id=menu><form method=dialog class=row><b>Etapas</b><button aria-label="Fechar">×</button></form><div id=chapterList></div></dialog>
 <div id=strip><b>Ficha técnica</b><div id=tabs><button>Medidas</button><button>Peças</button><button>Custos</button><button>Plano</button></div></div>
 <div id=sheet hidden>
@@ -250,7 +304,9 @@ function shift(){
 }
 function reportGear(){
  let crossed=(+$('teeth').value===24&&+$('pin').value<=16)||(+$('teeth').value===42&&+$('pin').value>=24)
- $('meters').textContent=(!diam?'Confira as medidas':(ratio*diam*pi/1000).toFixed(2).replace('.',',')+' m por volta · '+('Ø '+diam.toLocaleString('pt-BR')+' mm'))+(crossed?' · Evite cruzar a corrente':'')
+ $('meters').innerHTML=(!diam?'Confira as medidas':'<b>'+(ratio*diam*pi/1000).toFixed(2).replace('.',',')+' m</b> por volta')+(crossed?'<span>Evite cruzar a corrente</span>':'')
+ $('meters').title='Diâmetro de referência '+diam.toLocaleString('pt-BR')+' mm'
+
 }
 function roll(t){
  pedals.rotation.z=-t;spin.rotation.z=-ratio*t;front.rotation.z=-ratio*t*.3003/.368
@@ -258,7 +314,7 @@ function roll(t){
  links.forEach((g,i)=>{let u=(i/links.length+rf*t/travel)%1,a=track.getPoint(u),b=track.getPoint((u+.002)%1);g.position.copy(a);g.rotation.z=Math.atan2(b.y-a.y,b.x-a.x)})
 }
 for(let [id,values,initial] of [['teeth',frontTeeth,34],['pin',rearTeeth,20]]){
- values.forEach(n=>$(id).add(new Option(n+' D',n)));$(id).value=initial;$(id).onchange=()=>{shift();render(progress)}
+ values.forEach(n=>$(id).add(new Option(n+' D',n)));$(id).value=initial;$(id).onchange=()=>{shift();gearDrawing();render(progress)}
 }
 shift()
 
@@ -287,13 +343,12 @@ function draw(){
  cam.position.set(focus+5*Math.sin(yaw)*Math.cos(pitch),fy+5*Math.sin(pitch),zfocus+5*Math.cos(yaw)*Math.cos(pitch));cam.lookAt(focus,fy,zfocus);r.render(s,cam)
 }
 function resize(){r.setPixelRatio(Math.min(devicePixelRatio,1.8));r.setSize(c.clientWidth,c.clientHeight,false);draw()}
-function camera(){
+function destination(){
  const presets=[[-.08,.11,-.43,.145,.99], [R,.035,-1.14,.25,1.54],[-.51,.054,-.91,.45,1.42],[X,Y,-.98,.31,4.5],[X,Y,-.72,.18,2.05],[X,Y,-1.22,.27,2.62],[X,Y,-1.1,.28,1.79],[-.4,-.056,-.34,.47,1.95],[X,Y+.038,-2.69,.25,3.8],[-.08,.133,-.26,.11,1]]
  ;[focus,fy,yaw,pitch,zoom]=({stock:[0,.135,-.22,.12,1],car:presets[0],rear:[X,.11,-1.57,.09,1.19],explode:[X,Y,-1.12,.4,1.24]})[mode]||presets[step]
  zfocus=0
  if(mode==='explode'&&select.selectedIndex>0){yaw=-.52;pitch=.27;zoom=inventory[select.selectedIndex][3]}
  if(c.clientWidth<550)zoom*=.94
- draw()
 }
 const smooth=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)}
 function render(t){
@@ -336,16 +391,16 @@ function render(t){
  zfocus=[0,0,0,-.11,0,0,0,.025,.12][index]
  }
  roll((k===0||k===9)&&mode==='stage'?t*2*pi:0)
- $('scrub').value=Math.round(100*t);$('pct').textContent=Math.round(100*t)+'%'
+ $('scrub').value=Math.round(100*t);$('pct').textContent=Math.round(100*t)+'%';$('scrub').style.setProperty('--fill',100*t+'%')
  draw()
 }
-function stop(){cancelAnimationFrame(frame);playing=false;$('play').textContent=progress>=1?'Reproduzir':'Continuar'}
+function stop(){cancelAnimationFrame(frame);playing=false;playerIcon()}
 function play(){
  if(playing){stop();return}
  if(innerWidth<=850&&c.getBoundingClientRect().top<0)c.parentElement.scrollIntoView({block:'start'})
  if(mode!=='stage')go(step,false)
  if(progress>=1)render(0)
- playing=true;$('play').textContent='Pausar'
+ playing=true;playerIcon()
  let duration=[6500,2700,2900,3300,4200,3600,5300,4300,2900,7200][step],start=performance.now()-progress*duration
  function tick(now){render(Math.max(0,Math.min(1,(now-start)/duration)));if(progress<1)frame=requestAnimationFrame(tick);else stop()}
  frame=requestAnimationFrame(tick)
@@ -364,7 +419,7 @@ function labels(){
  $('legend').textContent=({stock:'Caloi • configuração original',car:'Proposta completa',explode:'Conjunto do eixo • peças separadas',rear:'Alinhamento traseiro'})[mode]||data[step][3]
  $('legend').style.setProperty('--dot',mode==='stage'&&step===1?'#ff6446':'#d4f734')
  $('cut').setAttribute('aria-pressed',see);$('cut').disabled=mode==='stock'||mode==='stage'&&step===3||mode==='explode'&&![0,6].includes(select.selectedIndex)
- $('play').textContent=mode==='stage'?'Reproduzir':'Ver etapa';compact()
+ $('play').textContent=mode==='stage'?'Reproduzir':'Ver etapa';compact();decorate()
 }
 function go(n,animate=true){
  if(animate&&innerWidth<=850&&c.getBoundingClientRect().top<0)c.parentElement.scrollIntoView({block:'start'})
@@ -373,7 +428,7 @@ function go(n,animate=true){
  ;['title','desc','note'].forEach((id,i)=>$(id).textContent=data[n][i])
  ;[...$('steps').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n))
  $('back').disabled=!n;$('next').textContent=n===9?'Voltar ao início ↺':'Próxima etapa →'
- labels();camera();render(1);if(animate&&!reduce.matches)play()
+ labels();camera();if(animate&&!reduce.matches){render(0);play()}else render(1)
 }
 data.forEach((d,i)=>{let b=document.createElement('button');b.textContent=String(i+1).padStart(2,'0');b.ariaLabel=d[0];b.title=d[0];b.onclick=()=>go(i);$('steps').append(b)})
 $('back').onclick=()=>go(step-1);$('next').onclick=()=>go((step+1)%10)
@@ -382,17 +437,17 @@ $('play').onclick=play;$('again').onclick=()=>{go(step,false);play()}
 $('scrub').oninput=e=>{let n=+e.target.value/100;if(mode!=='stage')go(step,false);stop();render(n);stop()}
 $('cut').onclick=()=>{see=!see;$('cut').setAttribute('aria-pressed',see);render(progress)}
 select.onchange=()=>{see=!select.selectedIndex;labels();camera();render(1)}
-function scale(f){zoom=Math.min(12,Math.max(.55,zoom*f));draw()}
+function scale(f){interrupt();zoom=Math.min(12,Math.max(.55,zoom*f));draw()}
 $('plus').onclick=()=>scale(1.2);$('minus').onclick=()=>scale(1/1.2);$('reset').onclick=camera
 c.onwheel=e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.001))}
 let drag
 c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)}
-function orbit(x,y){yaw+=x;pitch=Math.max(-1.4,Math.min(1.4,pitch+y));draw()}
+function orbit(x,y){interrupt();yaw+=x;pitch=Math.max(-1.4,Math.min(1.4,pitch+y));draw()}
 c.onpointermove=e=>{if(drag){orbit((drag[0]-e.clientX)*.01,(e.clientY-drag[1])*.01);drag=[e.clientX,e.clientY]}}
 c.onlostpointercapture=c.onpointerup=()=>drag=null
 c.onkeydown=e=>{let k=e.key;if(k.startsWith('Arrow')){e.preventDefault();orbit((k==='ArrowLeft')*.15-(k==='ArrowRight')*.15,(k==='ArrowUp')*.12-(k==='ArrowDown')*.12)}if(k==='+'||k==='-')scale(k==='+'?1.2:1/1.2)}
 
-const short=['Gire a bicicleta ou mude de marcha. Veja quanto ela avança a cada volta do pedal.','Em vermelho, onde o estepe encontra a traseira original.','Uma traseira dedicada abre espaço para o pneu e a transmissão.','Os dois rolamentos se alojam nas pontas do cubo.','O centro da roda encontra a flange. Os furos precisam coincidir.','O disco fica à esquerda e a catraca de sete pinhões à direita.','Veja o eixo atravessar os dois apoios e os rolamentos.','Escolha entre três coroas e sete pinhões. A corrente acompanha a seleção.','O disco gira entre as pastilhas. A pinça fica presa ao quadro.','Reproduza o movimento e compare marchas leves e pesadas.']
+const short=['Mude a marcha e compare o avanço por pedalada.','Em vermelho, onde o estepe encontra a traseira original.','Uma traseira dedicada abre espaço para o pneu e a transmissão.','Os dois rolamentos se alojam nas pontas do cubo.','O centro da roda encontra a flange. Os furos precisam coincidir.','O disco fica à esquerda e a catraca de sete pinhões à direita.','Veja o eixo atravessar os dois apoios e os rolamentos.','Escolha entre três coroas e sete pinhões. A corrente acompanha a seleção.','O disco gira entre as pastilhas. A pinça fica presa ao quadro.','Reproduza o movimento e compare marchas leves e pesadas.']
 function compact(){
  let normal=mode==='stage'
  $('brief').textContent=normal?short[step]:({stock:'A Caloi antes da adaptação.',car:'Quadro dedicado com transmissão 3 × 7.',rear:'Observe o espaço entre os braços da traseira.',explode:inventory[select.selectedIndex][1]})[mode]
@@ -438,5 +493,60 @@ function sum(){
 }
 $('sheet').addEventListener('input',sum);sum()
 
-new ResizeObserver(resize).observe(c);go(0,false);resize();$('error').hidden=true
+const arrow='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>'
+function playerIcon(){
+ const free=mode!=='stage',name=free?'Ver etapa':playing?'Pausar':progress>=1?'Reproduzir':'Continuar'
+ const btn=$('play')
+ btn.classList.toggle('free',free);btn.title=name;btn.ariaLabel=name
+ btn.innerHTML=free?name:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(playing?'M6 4h4v16H6zM14 4h4v16h-4z':'M6 3L21 12L6 21Z')+'"/></svg>'
+}
+function gearDrawing(){
+ for(let [key,id] of [['teeth','bigRing'],['pin','smallRing']]){
+  let n=+$(key).value,svg=$(id),angle=Math.PI*2/n
+  if(svg.parentElement.dataset.value===String(n))continue
+  svg.parentElement.dataset.value=n
+  let poly=''
+  for(let i=0;i<n;i++)for(let [phase,radius] of [[0,46],[.14,51],[.54,51],[.68,46]]){
+   let a=(i+phase)*angle;poly+=(radius*Math.cos(a)).toFixed(2)+','+(radius*Math.sin(a)).toFixed(2)+' '
+  }
+  svg.innerHTML='<g><polygon points="'+poly+'"/><circle r="39"/></g>'
+  if(!reduce.matches&&typeof zoom==='number')svg.firstElementChild.animate([{transform:'rotate(-24deg)'},{transform:'rotate(0)'}],{duration:360,easing:'ease-out'})
+ }
+}
+function decorate(){
+ $('num').textContent=String(step+1).padStart(2,'0')+' / 10'
+ $('next').innerHTML='<span>'+(step===9?'Voltar ao início':data[step+1][0])+'</span>'+arrow
+ $('next').ariaLabel=step===9?'Voltar ao início':'Próxima etapa, '+data[step+1][0]
+ $('context').querySelector('summary').textContent='Detalhes da etapa'
+ playerIcon()
+ if(!reduce.matches){
+  for(let id of ['title','brief']){let el=$(id);el.getAnimations().forEach(a=>a.cancel());el.animate([{opacity:.25,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:260,easing:'ease-out'})}
+ }
+}
+let flight=0
+function interrupt(){cancelAnimationFrame(flight);flight=0}
+function pose(){return [focus,fy,yaw,pitch,zoom,zfocus]}
+function camera(){
+ interrupt()
+ let from=pose()
+ destination()
+ if(mode==='explode'&&select.selectedIndex)zfocus=[0,0,0,-.11,0,0,0,.025,.12][select.selectedIndex]
+ let to=pose()
+ if(!from.every(Number.isFinite)||reduce.matches){draw();return}
+ let angle=to[2]-from[2];to[2]=from[2]+Math.atan2(Math.sin(angle),Math.cos(angle))
+ let started=performance.now(),duration=460
+ function move(time){
+   let t=Math.max(0,Math.min((time-started)/duration,1)),v=t*t*(3-2*t)
+   ;[focus,fy,yaw,pitch,zoom,zfocus]=from.map((n,i)=>n+(to[i]-n)*v)
+   zoom=from[4]**(1-v)*to[4]**v
+   if(t>0&&(!playing||t===1))draw()
+   if(t<1)flight=requestAnimationFrame(move);else flight=0
+ }
+ move(started)
+}
+c.addEventListener('pointerdown',interrupt)
+reduce.addEventListener('change',()=>{if(reduce.matches){interrupt();stop();destination();render(1);playerIcon()}})
+
+
+gearDrawing();new ResizeObserver(resize).observe(c);go(0,false);resize();$('error').hidden=true
 </script></html>
